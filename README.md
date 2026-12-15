@@ -44,12 +44,12 @@ PulseOps is a full-stack incident management and runbook triage platform built f
 
 ## Tech Stack
 
-| Layer | Technologies & Versions |
+| Layer | Technologies & Version Ranges (from `package.json`) |
 | --- | --- |
-| **Frontend (`client/`)** | React `19.0.0`, React Router `7.4.0`, Axios `1.8.4`, Tailwind CSS `4.0.15` (`@tailwindcss/vite`), Lucide React `0.483.0`, Vite `6.2.3` |
-| **Backend (`server/`)** | Node.js (ES Modules), Express `5.1.0`, Mongoose `8.12.1`, Zod `3.24.2`, `jsonwebtoken` `9.0.2`, `bcryptjs` `2.4.3`, `helmet` `8.0.0`, `cors` `2.8.5`, `express-rate-limit` `7.5.0`, `morgan` `1.10.0`, `dotenv` `16.4.7` |
+| **Frontend (`client/`)** | React `^19.0.0`, React Router `^7.4.0`, Axios `^1.8.4`, Tailwind CSS `^4.0.15` (`@tailwindcss/vite`), Lucide React `^0.483.0`, Vite `^6.2.3` |
+| **Backend (`server/`)** | Node.js (ES Modules), Express `^5.1.0`, Mongoose `^8.12.1`, Zod `^3.24.2`, `jsonwebtoken` `^9.0.2`, `bcryptjs` `^2.4.3`, `helmet` `^8.0.0`, `cors` `^2.8.5`, `express-rate-limit` `^7.5.0`, `morgan` `^1.10.0`, `dotenv` `^16.4.7` |
 | **Database** | MongoDB `7` (`mongo:7` in `docker-compose.yml`) |
-| **Testing & Dev Tooling** | Vitest `3.0.8`, Supertest `7.0.0`, `concurrently` `9.1.2` |
+| **Testing & Dev Tooling** | Vitest `^3.0.8`, Supertest `^7.0.0`, `concurrently` `^9.1.2` |
 
 ---
 
